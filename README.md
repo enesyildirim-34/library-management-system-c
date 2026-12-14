@@ -1,6 +1,6 @@
 # library-management-system-c
 File-persisted Library Management System in C using linked lists, dynamic arrays, and CSV storage.
-```markdown
+
 # Library Management System (C)
 
 A comprehensive CLI-based Library Automation System built in C using dynamic data structures and persistent CSV file storage.
